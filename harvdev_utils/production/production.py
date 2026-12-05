@@ -2375,7 +2375,6 @@ class GenotypeRelationship(Base):
     __tablename__ = 'genotype_relationship'
     __table_args__ = (
         UniqueConstraint('subject_id', 'type_id', 'object_id', 'pub_id', name='genotype_relationship_c1'),
-        Index('genotype_relationship_idx1', 'genotype_relationship_id'),
         Index('genotype_relationship_idx2', 'subject_id'),
         Index('genotype_relationship_idx3', 'object_id'),
         Index('genotype_relationship_idx4', 'type_id'),
